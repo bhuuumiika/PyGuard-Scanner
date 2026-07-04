@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Quarantine
+quarantine/*
+!quarantine/.gitkeep
+scan_log.txt
